@@ -4,9 +4,9 @@ Below is a workflow you can use to contribute using GitHub and GitHub Desktop.
 
 1. Through GitHub’s web interface, “fork” the main repo to your personal GitHub account. (Use the “Fork” button on the main repo at the top right of the page. This sets up your own “version” of the repo on your account.)
 2. Clone YOUR version of the repo to your machine, enter the URL and specify local folder. (From GitHub Desktop, click File -> Clone Repository.)
-3. Create new branch for the feature you want to work on. (In GitHub Desktop, click the current branch dropdown and create the new branch there.)
-4. Make changes to your code to add your feature. (You should see changes in your GitHub desktop application, indicating which files changed, and what the changes are.)
-5. Commit your changes and publish your branch to your personal forked version of the repo. (Use the commit button in the bottom left hand of GitHub desktop to commit. Use the Publish button near the top to push this to your repo.
+3. Create a new branch for the feature or fix you want to work on. (In GitHub Desktop, click the current branch dropdown and create the new branch there.)
+4. Code your new feature. (You should see changes in your GitHub desktop application, indicating which files changed, and what the changes are, along with the option to commit them.)
+5. Commit your changes and publish your branch to your personal forked version of the repo. (Use the commit button in the bottom left hand of GitHub desktop to commit. Use the Publish button near the top to push this to your repo.)
 
 ## Merging Code into the Main Repo
 
